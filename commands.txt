@@ -1,1 +1,3 @@
 git config --global user.name "name"
+
+cd <foldername> it converts to the main with help of this command
